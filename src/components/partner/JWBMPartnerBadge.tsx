@@ -23,8 +23,8 @@ export default function PartnerBadge() {
             >
                 <div className="relative">
                     {/* Main Badge */}
-                    <div className="bg-gradient-to-l from-purple-600 via-purple-700 to-purple-800 text-white
-                          px-4 py-4 rounded-l-xl shadow-xl border-l-2 border-purple-400
+                    <div className="bg-[#24231f] text-white
+                          px-4 py-4 rounded-l-xl shadow-xl border-l-2 border-[#d8b267]
                           sm:px-3 sm:py-3 sm:rounded-l-lg">
                         <motion.div
                             className="w-10 h-10 sm:w-8 sm:h-8 bg-white/20 rounded-full flex items-center justify-center"

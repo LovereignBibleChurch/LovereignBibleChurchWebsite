@@ -69,7 +69,7 @@ export default function ShopHero() {
 
                     {/* Right Product Image */}
                     <div className="relative flex items-center justify-center">
-                        <div className="absolute inset-0 bg-gradient-to-br from-gray-200 to-gray-300 rounded-full blur-3xl opacity-40" />
+                        <div className="absolute inset-0 bg-gray-200 rounded-full opacity-20" />
 
                         <div className="relative">
                             <img

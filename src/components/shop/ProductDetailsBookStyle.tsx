@@ -55,9 +55,9 @@ export default function ProductDetailsBookStyle({ product, imageUrl }: ProductDe
               transition={{ duration: 0.8 }}
             >
               <div className="relative">
-                <div className="absolute -inset-4 bg-gradient-to-r from-gray-700/20 to-gray-600/20 rounded-2xl blur-xl" />
+                <div className="absolute -inset-4 bg-white/5 rounded-2xl" />
                 <div
-                  className="relative rounded-lg overflow-hidden shadow-2xl w-80 h-96 bg-gradient-to-br from-gray-900 to-black"
+                  className="relative rounded-lg overflow-hidden shadow-2xl w-80 h-96 bg-[#121210]"
                   onMouseEnter={() => setIsImageHovered(true)}
                   onMouseLeave={() => setIsImageHovered(false)}
                 >
@@ -136,7 +136,7 @@ export default function ProductDetailsBookStyle({ product, imageUrl }: ProductDe
 
               <div className="flex flex-wrap gap-4 mb-8">
                 <AddToCartButton product={product} imageUrl={selectedImage} className="bg-teal-600 hover:bg-teal-500 text-black px-6 py-3 rounded-full font-medium transition-all duration-300" />
-                <button className="flex items-center gap-2 bg-gradient-to-r from-gray-700 to-gray-800 hover:from-gray-600 hover:to-gray-700 text-gray-100 px-6 py-3 rounded-full font-medium transition-all duration-300 border border-gray-600/30">
+                <button className="flex items-center gap-2 bg-[#25251f] hover:bg-[#35352d] text-gray-100 px-6 py-3 rounded-full font-medium transition-all duration-300 border border-gray-600/30">
                   <Share2 className="h-5 w-5" />
                   Share
                 </button>
@@ -159,7 +159,7 @@ export default function ProductDetailsBookStyle({ product, imageUrl }: ProductDe
                   </div>
                 </div>
 
-                <div className="bg-gradient-to-r from-gray-900 to-black p-6 rounded-lg border border-gray-800">
+                <div className="bg-[#181816] p-6 rounded-lg border border-gray-800">
                   <h3 className="font-semibold mb-3 text-white">Product Details</h3>
                   <ul className="space-y-2 text-sm text-gray-300">
                     <li className="flex items-center gap-2">

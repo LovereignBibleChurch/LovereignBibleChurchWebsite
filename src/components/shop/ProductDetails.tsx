@@ -25,7 +25,7 @@ export default function ProductDetail({ product, imageUrl }: ProductDetailProps)
                 <div className="flex flex-col gap-4">
                     {/* Main Image */}
                     <div
-                        className="relative bg-gradient-to-br from-gray-900 to-black rounded-xl overflow-hidden aspect-square"
+                        className="relative bg-[#121210] rounded-xl overflow-hidden aspect-square"
                         onMouseEnter={() => setIsImageHovered(true)}
                         onMouseLeave={() => setIsImageHovered(false)}
                     >
@@ -125,7 +125,7 @@ export default function ProductDetail({ product, imageUrl }: ProductDetailProps)
                         </button>
                     </div>
 
-                    <div className="bg-gradient-to-r from-gray-900 to-black p-6 rounded-lg border border-gray-800">
+                    <div className="bg-[#181816] p-6 rounded-lg border border-gray-800">
                         <h3 className="font-semibold mb-3 text-white">Product Details</h3>
                         <ul className="space-y-2 text-sm text-gray-300">
                             <li className="flex items-center gap-2">

@@ -51,7 +51,7 @@ export default function TrilogyModal({
         animate={{ opacity: 1 }}
         exit={{ opacity: 0 }}
         style={{
-          background: 'radial-gradient(ellipse at center, rgba(75, 0, 130, 0.4) 0%, rgba(25, 25, 112, 0.6) 40%, rgba(0, 0, 0, 0.8) 100%)'
+          background: 'rgba(0, 0, 0, 0.8)'
         }}
         onClick={onClose}
       >
@@ -63,22 +63,22 @@ export default function TrilogyModal({
           transition={{ type: "spring", damping: 25, stiffness: 300 }}
           onClick={e => e.stopPropagation()}
           style={{
-            background: 'linear-gradient(135deg, #1a0b2e 0%, #2d1b3d 25%, #4a2c5a 50%, #2d1b3d 75%, #1a0b2e 100%)',
+            background: '#171713',
             boxShadow: '0 25px 50px -12px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 215, 0, 0.1), inset 0 1px 0 rgba(255, 215, 0, 0.1)'
           }}
         >
           {/* Decorative border */}
-          <div className="absolute inset-0 rounded-2xl border-2 border-gradient-to-r from-yellow-400 via-yellow-500 to-yellow-600 opacity-30"></div>
+          <div className="absolute inset-0 rounded-2xl border-2 border-[#d8b267]/30 opacity-30"></div>
           
           {/* Golden accent lines */}
-          <div className="absolute top-0 left-1/2 transform -translate-x-1/2 w-24 sm:w-32 h-1 bg-gradient-to-r from-transparent via-yellow-400 to-transparent opacity-60"></div>
-          <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-24 sm:w-32 h-1 bg-gradient-to-r from-transparent via-yellow-400 to-transparent opacity-60"></div>
+          <div className="absolute top-0 left-1/2 transform -translate-x-1/2 w-24 sm:w-32 h-1 bg-[#d8b267]/20 opacity-60"></div>
+          <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-24 sm:w-32 h-1 bg-[#d8b267]/20 opacity-60"></div>
 
           <div className="relative rounded-2xl p-4 sm:p-6 lg:p-8">
             <button
               className="absolute top-2 right-2 sm:top-4 sm:right-4 p-2 rounded-full transition-all duration-300 hover:scale-110 z-10"
               style={{
-                background: 'linear-gradient(135deg, rgba(255, 215, 0, 0.2) 0%, rgba(255, 193, 7, 0.3) 100%)',
+                background: '#171713',
                 backdropFilter: 'blur(10px)',
                 border: '1px solid rgba(255, 215, 0, 0.3)'
               }}
@@ -91,9 +91,9 @@ export default function TrilogyModal({
             {/* Header with decorative elements */}
             <div className="text-center mb-4 sm:mb-6 relative">
               <div className="flex items-center justify-center gap-2 sm:gap-3 mb-2">
-                <div className="w-4 sm:w-6 h-px bg-gradient-to-r from-transparent via-yellow-400 to-transparent"></div>
+                <div className="w-4 sm:w-6 h-px bg-[#d8b267]/20"></div>
                 <BookOpen className="w-4 h-4 sm:w-5 sm:h-5 text-yellow-400" />
-                <div className="w-4 sm:w-6 h-px bg-gradient-to-r from-transparent via-yellow-400 to-transparent"></div>
+                <div className="w-4 sm:w-6 h-px bg-[#d8b267]/20"></div>
               </div>
               
               <motion.h2 
@@ -102,13 +102,7 @@ export default function TrilogyModal({
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.2 }}
                 style={{
-                  background: 'linear-gradient(110deg, #ffd700 45%, #fff 50%, #ffd700 55%)',
-                  backgroundSize: '200% 100%',
-                  backgroundClip: 'text',
-                  WebkitBackgroundClip: 'text',
-                  color: 'transparent',
-                  animation: 'shimmer 2s ease-in-out infinite alternate',
-                  textShadow: '0 0 20px rgba(255, 215, 0, 0.3)'
+                  color: '#f0cf82'
                 }}
               >
                 The Trilogy
@@ -148,7 +142,7 @@ export default function TrilogyModal({
                 <motion.button
                   className="p-2.5 rounded-full transition-all duration-300 hover:scale-110 active:scale-95"
                   style={{
-                    background: 'linear-gradient(135deg, rgba(255, 215, 0, 0.15) 0%, rgba(255, 193, 7, 0.25) 100%)',
+                    background: '#171713',
                     backdropFilter: 'blur(10px)',
                     border: '1px solid rgba(255, 215, 0, 0.3)',
                     boxShadow: '0 4px 15px rgba(255, 215, 0, 0.1)'
@@ -166,7 +160,7 @@ export default function TrilogyModal({
                 <motion.button
                   className="p-2.5 rounded-full transition-all duration-300 hover:scale-110 active:scale-95"
                   style={{
-                    background: 'linear-gradient(135deg, rgba(255, 215, 0, 0.15) 0%, rgba(255, 193, 7, 0.25) 100%)',
+                    background: '#171713',
                     backdropFilter: 'blur(10px)',
                     border: '1px solid rgba(255, 215, 0, 0.3)',
                     boxShadow: '0 4px 15px rgba(255, 215, 0, 0.1)'
@@ -186,7 +180,7 @@ export default function TrilogyModal({
               <motion.button
                 className="hidden sm:block p-3 rounded-full transition-all duration-300 hover:scale-110 active:scale-95 flex-shrink-0"
                 style={{
-                  background: 'linear-gradient(135deg, rgba(255, 215, 0, 0.15) 0%, rgba(255, 193, 7, 0.25) 100%)',
+                  background: '#171713',
                   backdropFilter: 'blur(10px)',
                   border: '1px solid rgba(255, 215, 0, 0.3)',
                   boxShadow: '0 4px 15px rgba(255, 215, 0, 0.1)'
@@ -204,7 +198,7 @@ export default function TrilogyModal({
               {/* Book image - responsive sizing */}
               <div className="relative flex-1 max-w-xs sm:max-w-md order-1 sm:order-none">
                 {/* Book spotlight effect */}
-                <div className="absolute inset-0 rounded-xl bg-gradient-to-t from-yellow-400/10 via-transparent to-purple-400/10 blur-xl scale-110"></div>
+                <div className="absolute inset-0 rounded-xl bg-[#d8b267]/20 blur-xl scale-110"></div>
                 
                 <motion.div
                   className="relative rounded-xl overflow-hidden mx-auto"
@@ -227,7 +221,7 @@ export default function TrilogyModal({
                   />
                   
                   {/* Golden frame overlay */}
-                  <div className="absolute inset-0 border-2 border-gradient-to-br from-yellow-400/30 via-transparent to-yellow-600/30 rounded-xl"></div>
+                  <div className="absolute inset-0 border-2 border-[#d8b267]/30 rounded-xl"></div>
                 </motion.div>
               </div>
 
@@ -235,7 +229,7 @@ export default function TrilogyModal({
               <motion.button
                 className="hidden sm:block p-3 rounded-full transition-all duration-300 hover:scale-110 active:scale-95 flex-shrink-0"
                 style={{
-                  background: 'linear-gradient(135deg, rgba(255, 215, 0, 0.15) 0%, rgba(255, 193, 7, 0.25) 100%)',
+                  background: '#171713',
                   backdropFilter: 'blur(10px)',
                   border: '1px solid rgba(255, 215, 0, 0.3)',
                   boxShadow: '0 4px 15px rgba(255, 215, 0, 0.1)'
@@ -263,7 +257,7 @@ export default function TrilogyModal({
                   }`}
                   style={{
                     background: idx === current 
-                      ? 'linear-gradient(90deg, #ffd700 0%, #ffed4a 50%, #ffd700 100%)'
+                      ? '#d8b267'
                       : 'rgba(147, 51, 234, 0.3)',
                     boxShadow: idx === current 
                       ? '0 0 15px rgba(255, 215, 0, 0.4)' 
@@ -282,7 +276,7 @@ export default function TrilogyModal({
               <motion.div 
                 className="inline-flex items-center gap-2 px-4 sm:px-6 py-2 rounded-full text-xs sm:text-sm font-medium"
                 style={{
-                  background: 'linear-gradient(135deg, rgba(255, 215, 0, 0.1) 0%, rgba(147, 51, 234, 0.15) 100%)',
+                  background: '#171713',
                   border: '1px solid rgba(255, 215, 0, 0.2)',
                   color: '#e5d4ff'
                 }}
