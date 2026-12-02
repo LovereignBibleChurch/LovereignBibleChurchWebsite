@@ -57,7 +57,7 @@ export default function PhotoGallery({galleryImages}: {galleryImages: GalleryIma
                     transition={{ duration: 0.8 }}
                 >
                     <span className="text-xs font-bold tracking-[0.2em] text-purple-400/70 uppercase block mb-4">Media</span>
-                    <h2 className="font-display text-4xl md:text-5xl font-semibold text-white mb-4">Photo Gallery</h2>
+                    <h2 className="font-display text-3xl md:text-4xl font-semibold text-white mb-4">Photo Gallery</h2>
                     <div className="divider-glow w-32 mx-auto" />
                 </motion.div>
 

@@ -1,5 +1,5 @@
 import type React from "react"
-import { Inter, Playfair_Display } from "next/font/google"
+import localFont from "next/font/local"
 import "./globals.css"
 import Navbar from "@/components/Navbar"
 import PartnerBadge from "@/components/partner/JWBMPartnerBadge";
@@ -11,12 +11,18 @@ import FooterSwitch from "@/components/FooterSwitch"
 import { SpeedInsights } from "@vercel/speed-insights/next"
 import { Analytics } from "@vercel/analytics/next"
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" })
-const playfair = Playfair_Display({
-  subsets: ["latin"],
-  variable: "--font-playfair",
-  style: ["normal", "italic"],
-  weight: ["400", "500", "600", "700"],
+const montserrat = localFont({
+  src: [
+    { path: "../../public/fonts/MontserratAlternates-Light.ttf", weight: "300", style: "normal" },
+    { path: "../../public/fonts/MontserratAlternates-Regular.ttf", weight: "400", style: "normal" },
+    { path: "../../public/fonts/MontserratAlternates-Italic.ttf", weight: "400", style: "italic" },
+    { path: "../../public/fonts/MontserratAlternates-Medium.ttf", weight: "500", style: "normal" },
+    { path: "../../public/fonts/MontserratAlternates-SemiBold.ttf", weight: "600", style: "normal" },
+    { path: "../../public/fonts/MontserratAlternates-Bold.ttf", weight: "700", style: "normal" },
+    { path: "../../public/fonts/MontserratAlternates-BoldItalic.ttf", weight: "700", style: "italic" },
+  ],
+  variable: "--font-montserrat",
+  display: "swap",
 })
 
 export const metadata = {
@@ -34,7 +40,7 @@ export default async function RootLayout({
   
   return (
     <html lang="en">
-      <body className={`${inter.variable} ${playfair.variable} font-sans`}>
+      <body className={`${montserrat.variable} font-sans`}>
         <CartProvider>
           <div className="flex flex-col min-h-screen bg-black">
             <a href="#main-content" className="skip-link">Skip to content</a>

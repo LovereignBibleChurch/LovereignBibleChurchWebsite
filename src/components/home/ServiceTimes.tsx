@@ -7,7 +7,7 @@ export default function ServiceTimes() {
       <div className="mx-auto max-w-5xl px-6 md:px-8">
         <div className="max-w-2xl border-b border-white/15 pb-8">
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#d8b267]">Weekly Schedule</p>
-          <h2 className="mt-4 font-display text-4xl font-semibold text-white md:text-5xl">Join Us for Worship</h2>
+          <h2 className="mt-4 font-display text-3xl font-semibold text-white md:text-4xl">Join Us for Worship</h2>
           <p className="mt-4 text-white/60">Gather with us in Wellspring, Achimota throughout the week.</p>
         </div>
         <dl className="divide-y divide-white/10">

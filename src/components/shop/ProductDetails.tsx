@@ -83,7 +83,7 @@ export default function ProductDetail({ product, imageUrl }: ProductDetailProps)
 
                     {/* Title and Price */}
                     <div>
-                        <h1 className="text-4xl md:text-5xl font-bold mb-4 text-white leading-tight">{product.title}</h1>
+                        <h1 className="text-3xl md:text-4xl font-bold mb-4 text-white leading-tight">{product.title}</h1>
                         <div className="flex items-center gap-3 mb-4">
                             {product.category && <span className="text-teal-500 text-sm font-medium">#{product.category}</span>}
                             <span className={`text-sm font-semibold ${isInStock ? "text-green-400" : "text-red-400"}`}>

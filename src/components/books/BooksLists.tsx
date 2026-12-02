@@ -48,7 +48,7 @@ export default function BooksLists() {
                 transition={{ duration: 0.6 }}
             >
                 <span className="text-xs font-bold tracking-[0.2em] text-purple-400/70 uppercase block mb-4">Published Works</span>
-                <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-semibold text-white mb-4">
+                <h1 className="font-display text-3xl md:text-4xl lg:text-4xl font-semibold text-white mb-4">
                     Books By Pastor John Winfred
                 </h1>
                 <div className="divider-glow w-40 mb-5" />

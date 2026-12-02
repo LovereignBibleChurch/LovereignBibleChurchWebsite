@@ -169,7 +169,7 @@ export default function BookDetails({ bookId }: BookDetailsProps) {
                                 <span className="text-gray-400 text-sm">(4.8/5 from 234 reviews)</span>
                             </div>
 
-                            <h1 className="font-display text-4xl md:text-5xl font-semibold text-white mb-4">{book.title}</h1>
+                            <h1 className="font-display text-3xl md:text-4xl font-semibold text-white mb-4">{book.title}</h1>
 
                             <p className="text-white/40 text-sm font-light mb-6">by Pastor John Winfred</p>
 

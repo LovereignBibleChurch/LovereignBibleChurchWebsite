@@ -28,7 +28,7 @@ export default function Hero({ items, primaryButtonText, primaryButtonLink = "/o
       <div className="absolute inset-0 bg-black/55" aria-hidden="true" />
       <div className="relative mx-auto w-full max-w-7xl px-6 pb-16 pt-28 md:px-8 md:pb-24 md:pt-36">
         <p className="mb-5 text-xs font-semibold uppercase tracking-[0.22em] text-[#f0cf82]">Lovereign Bible Church</p>
-        <h1 className="max-w-3xl text-balance font-display text-4xl font-semibold leading-[1.02] text-white md:text-6xl">{currentItem.title}</h1>
+        <h1 className="max-w-3xl text-balance font-display text-3xl font-semibold leading-[1.02] text-white md:text-4xl">{currentItem.title}</h1>
         {currentItem.subtitle && <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/80 md:text-xl">{currentItem.subtitle}</p>}
         {(primaryButtonText || secondaryButtonText) && <div className="mt-9 flex flex-wrap items-center gap-5">
           {primaryButtonText && <Link href={primaryButtonLink} className="inline-flex items-center gap-2 border border-[#d8b267] bg-[#d8b267] px-5 py-3 text-sm font-semibold text-[#17130a] transition-colors hover:bg-[#f0cf82]">{primaryButtonText}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>}

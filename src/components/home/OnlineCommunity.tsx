@@ -13,7 +13,7 @@ export default function OnlineCommunity() {
     <section className="border-y border-white/10 bg-[#121210] py-20 md:py-28">
       <div className="mx-auto max-w-5xl px-6 md:px-8">
         <div className="flex flex-col justify-between gap-8 border-b border-white/15 pb-8 md:flex-row md:items-end">
-          <div className="max-w-xl"><p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#d8b267]">Stay Connected</p><h2 className="mt-4 font-display text-4xl font-semibold text-white md:text-5xl">Our Online Community</h2><p className="mt-4 leading-7 text-white/60">Messages and updates from Lovereign Bible Church, wherever you are.</p></div>
+          <div className="max-w-xl"><p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#d8b267]">Stay Connected</p><h2 className="mt-4 font-display text-3xl font-semibold text-white md:text-4xl">Our Online Community</h2><p className="mt-4 leading-7 text-white/60">Messages and updates from Lovereign Bible Church, wherever you are.</p></div>
           <Link href="/media" className="w-fit border-b border-[#d8b267] pb-1 text-sm font-semibold text-[#f0cf82] hover:border-white hover:text-white">Explore Media</Link>
         </div>
         <div className="divide-y divide-white/10">

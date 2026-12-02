@@ -31,7 +31,7 @@ export default function CartPage() {
     return (
         <div className="bg-black text-foreground min-h-screen py-12">
             <div className="container mx-auto px-4">
-                <h1 className="text-4xl font-bold mb-12">Shopping Cart</h1>
+                <h1 className="text-3xl font-bold mb-12">Shopping Cart</h1>
 
                 {items.length === 0 ? (
                     <div className="flex flex-col items-center justify-center py-20">

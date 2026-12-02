@@ -26,7 +26,7 @@ export default function AboutFounder() {
           >
             <span className="text-xs font-bold tracking-[0.2em] text-purple-400/70 uppercase block mb-5">Founder</span>
 
-            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-semibold text-white leading-tight mb-8">
+            <h2 className="font-display text-3xl md:text-4xl lg:text-4xl font-semibold text-white leading-tight mb-8">
               Reverend<br />John Winfred
             </h2>
 

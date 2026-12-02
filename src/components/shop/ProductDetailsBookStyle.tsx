@@ -109,7 +109,7 @@ export default function ProductDetailsBookStyle({ product, imageUrl }: ProductDe
                 <span className="text-gray-400 text-sm">(128 reviews)</span>
               </div>
 
-              <h1 className="text-4xl md:text-5xl font-bold text-gray-100 mb-4">{product.title}</h1>
+              <h1 className="text-3xl md:text-4xl font-bold text-gray-100 mb-4">{product.title}</h1>
 
               <div className="flex flex-wrap gap-4 mb-6">
                 {product.category && (

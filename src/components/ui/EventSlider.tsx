@@ -77,7 +77,7 @@ export default function EventsSlider({
             >
               Exclusively for you
             </motion.span>
-            <h2 className="font-display text-4xl md:text-5xl font-semibold tracking-tight mb-4 italic text-white">
+            <h2 className="font-display text-3xl md:text-4xl font-semibold tracking-tight mb-4 italic text-white">
               {title}
             </h2>
             <div className="divider-glow w-32 mb-4" />

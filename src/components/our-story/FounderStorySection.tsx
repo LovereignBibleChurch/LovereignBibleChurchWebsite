@@ -31,7 +31,7 @@ export default function FounderStorySection() {
           transition={{ duration: 0.7 }}
         >
           <span className="text-xs font-bold tracking-[0.2em] text-purple-400/70 uppercase block mb-4">Our Foundation</span>
-          <h2 className="font-display text-4xl md:text-5xl font-semibold text-white">
+          <h2 className="font-display text-3xl md:text-4xl font-semibold text-white">
             The Founder&rsquo;s Journey
           </h2>
           <div className="divider-glow w-40 mt-5" />

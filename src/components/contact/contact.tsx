@@ -71,7 +71,7 @@ const Contact = () => {
             transition={{ duration: 0.6 }}
           >
             <span className="text-xs font-bold tracking-[0.2em] text-purple-400/70 uppercase block mb-4">Contact</span>
-            <h2 className="font-display text-4xl md:text-5xl font-semibold text-white mb-4">Get In Touch</h2>
+            <h2 className="font-display text-3xl md:text-4xl font-semibold text-white mb-4">Get In Touch</h2>
             <div className="divider-glow w-40 mb-4" />
             <p className="text-white/40 font-light">We&apos;d love to hear from you. Reach out through any of these channels.</p>
           </motion.div>

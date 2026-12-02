@@ -35,7 +35,7 @@
 
 @theme inline {
   --color-background: var(--background); --color-foreground: var(--foreground);
-  --font-sans: var(--font-inter), system-ui, sans-serif; --font-display: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-montserrat), sans-serif; --font-display: var(--font-montserrat), sans-serif;
   --color-card: var(--card); --color-card-foreground: var(--card-foreground);
   --color-popover: var(--popover); --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary); --color-primary-foreground: var(--primary-foreground);
@@ -49,14 +49,14 @@
 @layer base {
   * { @apply border-border; }
   html { color-scheme: dark; scroll-behavior: smooth; }
-  body { @apply bg-background text-foreground; font-family: var(--font-inter), system-ui, sans-serif; text-rendering: optimizeLegibility; }
+  body { @apply bg-background text-foreground; font-family: var(--font-montserrat), sans-serif; text-rendering: optimizeLegibility; }
   ::selection { background: color-mix(in srgb, var(--gold) 45%, transparent); color: var(--ink); }
   :focus-visible { outline: 2px solid var(--gold-strong); outline-offset: 3px; }
 }
 
 @layer utilities {
-  .font-display { font-family: var(--font-playfair), Georgia, serif; }
-  .font-body { font-family: var(--font-inter), system-ui, sans-serif; }
+  .font-display { font-family: var(--font-montserrat), sans-serif; }
+  .font-body { font-family: var(--font-montserrat), sans-serif; }
   .line-clamp-1, .line-clamp-2, .line-clamp-3 { overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; }
   .line-clamp-1 { -webkit-line-clamp: 1; } .line-clamp-2 { -webkit-line-clamp: 2; } .line-clamp-3 { -webkit-line-clamp: 3; }
   .glass, .glass-strong { background: var(--surface); border: 1px solid var(--line); box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; }

@@ -111,7 +111,7 @@ export default function PolicyPage() {
         <div className="mx-auto grid max-w-7xl gap-12 px-6 pb-16 pt-16 md:px-8 md:pb-20 md:pt-24 lg:grid-cols-[1.15fr_.85fr] lg:items-end">
           <div>
             <p className="mb-5 text-xs font-semibold uppercase tracking-[0.22em] text-[#d8b267]">Legal</p>
-            <h1 className="font-display text-4xl font-semibold leading-[1.05] text-white md:text-6xl">{policyMeta.title}</h1>
+            <h1 className="font-display text-3xl font-semibold leading-[1.05] text-white md:text-4xl">{policyMeta.title}</h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/60">
               How Lovereign Bible Church collects, uses and protects your personal information when you use the{" "}
               {policyMeta.appName}.
