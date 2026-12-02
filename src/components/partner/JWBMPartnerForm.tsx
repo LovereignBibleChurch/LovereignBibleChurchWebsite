@@ -145,7 +145,7 @@ This is a partnership application for the John Winfred Book Ministry.`,
                 <div className="flex flex-col md:flex-row">
                     {/* Information Section */}
                     <div
-                        className="bg-gradient-to-br from-purple-900/40 to-black p-4 sm:p-6 md:p-8
+                        className="bg-[#181816] p-4 sm:p-6 md:p-8
                        pt-16 md:pt-8 w-full md:w-2/5 flex flex-col justify-center
                        rounded-t-2xl md:rounded-l-2xl md:rounded-t-2xl"
                     >
@@ -292,7 +292,7 @@ This is a partnership application for the John Winfred Book Ministry.`,
                             {/* Submit Button */}
                             <button
                                 type="submit"
-                                className="w-full px-4 py-2.5 bg-gradient-to-r from-purple-600 to-purple-800
+                                className="w-full px-4 py-2.5 bg-[#8c692a]
                            hover:from-purple-700 hover:to-purple-900 text-white font-medium
                            rounded-lg shadow-lg transition-all duration-200 transform hover:translate-y-[-2px]
                            disabled:opacity-50 disabled:cursor-not-allowed text-sm sm:text-base"

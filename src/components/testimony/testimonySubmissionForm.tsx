@@ -143,7 +143,7 @@ export default function TestimonySubmissionForm({
           w-full
           max-w-sm sm:max-w-md
           max-h-[90vh]
-          bg-gradient-to-br from-white via-amber-50/50 to-orange-50/30
+          bg-white
           backdrop-blur-sm rounded-2xl shadow-2xl
           border border-amber-200/50
           relative overflow-y-auto
@@ -165,7 +165,7 @@ export default function TestimonySubmissionForm({
                             <motion.div className="text-center mb-4 sm:mb-6" variants={itemVariants}>
                                 <motion.div
                                     className="inline-flex items-center justify-center w-8 h-8 sm:w-10 sm:h-10
-                               bg-gradient-to-br from-amber-500/20 to-orange-500/20
+                               bg-amber-100
                                backdrop-blur-sm rounded-xl mb-2 sm:mb-3 border border-amber-200/30"
                                     whileHover={{ scale: 1.1, rotate: 360 }}
                                     transition={{ duration: 0.6 }}
@@ -174,10 +174,10 @@ export default function TestimonySubmissionForm({
                                 </motion.div>
 
                                 <h2 className="text-lg sm:text-xl md:text-2xl font-bold mb-1 sm:mb-2">
-                    <span className="bg-gradient-to-r from-gray-900 via-gray-700 to-gray-900 bg-clip-text text-transparent">
+                    <span className="text-gray-900">
                         Share Your{" "}
                     </span>
-                                    <span className="bg-gradient-to-r from-amber-600 to-orange-600 bg-clip-text text-transparent">
+                                    <span className="text-amber-700">
                         Story
                     </span>
                                 </h2>
@@ -296,8 +296,8 @@ export default function TestimonySubmissionForm({
                                     <motion.button
                                         type="submit"
                                         disabled={isSending}
-                                        className="w-full bg-gradient-to-r from-amber-600 to-orange-600
-                                   hover:from-amber-700 hover:to-orange-700
+                                        className="w-full bg-amber-700
+                                   hover:bg-amber-800
                                    text-white font-semibold py-2 sm:py-2.5 px-4 rounded-lg shadow-lg
                                    hover:shadow-xl transition-all duration-300
                                    disabled:opacity-50 disabled:cursor-not-allowed
