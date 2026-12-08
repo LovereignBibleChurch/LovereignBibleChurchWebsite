@@ -4,6 +4,7 @@ import ServiceTimes from "@/components/home/ServiceTimes"
 import {heroData} from "@/data/heroData";
 import EventsSlider from "@/components/ui/EventSlider";
 import OnlineCommunity from "@/components/home/OnlineCommunity";
+import OikosAppSection from "@/components/home/OikosAppSection";
 import TestimonyCorner from "@/components/home/TestimonyCorner";
 import { getTestimonials, getEvents } from "@/sanity/lib/queries";
 import BooksMiniCard from "@/components/books/BooksMiniCard";
@@ -25,6 +26,7 @@ export default async function Home() {
         <WelcomeMessage />
         <ServiceTimes />
         <OnlineCommunity />
+        <OikosAppSection />
         <TestimonyCorner testimonials={testimonials} />
     </div>
   )
